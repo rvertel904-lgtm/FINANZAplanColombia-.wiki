@@ -1,0 +1,4 @@
+- [Inicio](home)
+- [Guía de uso](Guía-de-uso)
+- [Marco Legal — Artículo 15](Marco-Legal)
+- [Apoyo al proyecto](Apoyo-al-proyecto)
